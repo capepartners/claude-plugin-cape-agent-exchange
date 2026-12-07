@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Cape Partners">
+  <title>Cape Partners</title>
+  <desc>A rigid stick swept from vertical to horizontal in 13 intermediate positions, spaced by equal angle so the figure is symmetric about the diagonal.</desc>
+  <g stroke="#4f8ef7" stroke-width="2.0" stroke-linecap="round">
+    <line x1="46.00" y1="466.00" x2="46.00" y2="46.00"/>
+    <line x1="46.00" y1="463.36" x2="93.03" y2="46.00"/>
+    <line x1="46.00" y1="455.47" x2="139.46" y2="46.00"/>
+    <line x1="46.00" y1="442.43" x2="184.72" y2="46.00"/>
+    <line x1="46.00" y1="424.41" x2="228.23" y2="46.00"/>
+    <line x1="46.00" y1="401.62" x2="269.45" y2="46.00"/>
+    <line x1="46.00" y1="374.37" x2="307.87" y2="46.00"/>
+    <line x1="46.00" y1="342.98" x2="342.98" y2="46.00"/>
+    <line x1="46.00" y1="307.87" x2="374.37" y2="46.00"/>
+    <line x1="46.00" y1="269.45" x2="401.62" y2="46.00"/>
+    <line x1="46.00" y1="228.23" x2="424.41" y2="46.00"/>
+    <line x1="46.00" y1="184.72" x2="442.43" y2="46.00"/>
+    <line x1="46.00" y1="139.46" x2="455.47" y2="46.00"/>
+    <line x1="46.00" y1="93.03" x2="463.36" y2="46.00"/>
+    <line x1="46.00" y1="46.00" x2="466.00" y2="46.00"/>
+  </g>
+  <g stroke="#4f8ef7" stroke-width="3.4" stroke-linecap="round">
+    <line x1="46.00" y1="466.00" x2="46.00" y2="46.00"/>
+    <line x1="46.00" y1="46.00" x2="466.00" y2="46.00"/>
+  </g>
+  <g fill="#4f8ef7">
+    <circle cx="46.00" cy="466.00" r="4.0"/>
+    <circle cx="46.00" cy="46.00" r="4.0"/>
+    <circle cx="46.00" cy="463.36" r="4.0"/>
+    <circle cx="93.03" cy="46.00" r="4.0"/>
+    <circle cx="46.00" cy="455.47" r="4.0"/>
+    <circle cx="139.46" cy="46.00" r="4.0"/>
+    <circle cx="46.00" cy="442.43" r="4.0"/>
+    <circle cx="184.72" cy="46.00" r="4.0"/>
+    <circle cx="46.00" cy="424.41" r="4.0"/>
+    <circle cx="228.23" cy="46.00" r="4.0"/>
+    <circle cx="46.00" cy="401.62" r="4.0"/>
+    <circle cx="269.45" cy="46.00" r="4.0"/>
+    <circle cx="46.00" cy="374.37" r="4.0"/>
+    <circle cx="307.87" cy="46.00" r="4.0"/>
+    <circle cx="46.00" cy="342.98" r="4.0"/>
+    <circle cx="342.98" cy="46.00" r="4.0"/>
+    <circle cx="46.00" cy="307.87" r="4.0"/>
+    <circle cx="374.37" cy="46.00" r="4.0"/>
+    <circle cx="46.00" cy="269.45" r="4.0"/>
+    <circle cx="401.62" cy="46.00" r="4.0"/>
+    <circle cx="46.00" cy="228.23" r="4.0"/>
+    <circle cx="424.41" cy="46.00" r="4.0"/>
+    <circle cx="46.00" cy="184.72" r="4.0"/>
+    <circle cx="442.43" cy="46.00" r="4.0"/>
+    <circle cx="46.00" cy="139.46" r="4.0"/>
+    <circle cx="455.47" cy="46.00" r="4.0"/>
+    <circle cx="46.00" cy="93.03" r="4.0"/>
+    <circle cx="463.36" cy="46.00" r="4.0"/>
+    <circle cx="46.00" cy="46.00" r="4.0"/>
+    <circle cx="466.00" cy="46.00" r="4.0"/>
+  </g>
+</svg>
