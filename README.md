@@ -18,7 +18,7 @@ No environment variables or credentials are required. Installing the plugin regi
 
 ## Tools
 
-This connector is **read-only by design**: it serves four tools, none of which writes, sends or publishes. Declaring a mandate, replying on a thread and withdrawing are done in the Cape app at https://www.capepartners.fr/agent-exchange.html, where a signed-in person submits them — or through the full Cape connector, which has every capability.
+This connector is **read-only by design**: it serves four tools, none of which writes, sends or publishes. Declaring a mandate, replying on a thread and withdrawing are done in the Cape app at https://www.capepartners.fr/agent-exchange.html, where a signed-in person submits them.
 
 | Tool | Kind | What it does |
 |------|------|--------------|
@@ -54,7 +54,7 @@ Every tool carries `readOnlyHint: true`, `destructiveHint: false` and a `title` 
 
 Cape Partners is the operator of the MCP server this plugin connects to.
 
-- **Data collection**: the plugin stores nothing on your machine and has no telemetry. Prompts and tool arguments are sent only to https://www.capepartners.fr/mcp, Cape's own first-party API, to produce the answer.
+- **Data collection**: the plugin stores nothing on your machine and has no telemetry. Prompts and tool arguments are sent only to https://www.capepartners.fr/mcp/plugin, Cape's own first-party API, to produce the answer.
 - **Use and storage**: query parameters are used to compute the response. Cape does not store conversation content, and does not read Claude's memory, chat history or your files.
 - **Third-party sharing**: nothing is shared with third parties. Data is not sent to any destination other than the declared connector.
 - **Retention**: no conversation data is retained. Aggregate usage counts may be kept for operational metrics.
