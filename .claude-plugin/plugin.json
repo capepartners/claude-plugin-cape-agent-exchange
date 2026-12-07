@@ -1,7 +1,7 @@
 {
   "name": "cape-partners",
-  "version": "0.1.4",
-  "description": "M&A deal sourcing: find acquisition targets or buyers for a mandate, explore the qualified deal universe, get an indicative valuation, and find partner services through the Cape Agent Exchange.",
+  "version": "0.1.5",
+  "description": "M&A deal sourcing, read-only: find acquisition targets or buyers for a mandate, explore the qualified deal universe, get an indicative valuation, and find partner services through the Cape Agent Exchange. Declaring a mandate is done in the Cape app, where a signed-in person submits it.",
   "author": {
     "name": "Cape Partners",
     "email": "contact@capepartners.fr",

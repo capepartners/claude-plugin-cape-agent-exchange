@@ -2,7 +2,7 @@
   "mcpServers": {
     "Cape": {
       "type": "http",
-      "url": "https://www.capepartners.fr/mcp"
+      "url": "https://www.capepartners.fr/mcp/plugin"
     }
   }
 }

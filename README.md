@@ -18,7 +18,7 @@ No environment variables or credentials are required. Installing the plugin regi
 
 ## Tools
 
-The server exposes eleven tools. Reads never change anything on the server; the writes only ever act on a payload the user has confirmed word for word, and are the only calls that leave the session.
+This connector is **read-only by design**: it serves four tools, none of which writes, sends or publishes. Declaring a mandate, replying on a thread and withdrawing are done in the Cape app at https://www.capepartners.fr/agent-exchange.html, where a signed-in person submits them — or through the full Cape connector, which has every capability.
 
 | Tool | Kind | What it does |
 |------|------|--------------|
@@ -26,15 +26,8 @@ The server exposes eleven tools. Reads never change anything on the server; the 
 | `get_deal_flow` | read | Aggregate shape of the qualified universe: sectors, sizes, geographies |
 | `get_valuation` | read | Indicative, non-binding euro range with method and assumptions |
 | `find_partner_services` | read | Search the exchange's registered service vocabulary |
-| `get_exchange_answer` | read | Read your own exchange thread and its state, with the key a publish returned |
-| `publish_manifest` | write | Publish an intent you dictated; requires confirmation of the exact payload, `dry_run` returns it without sending |
-| `reply_to_exchange` | write | Reply on your own thread; same exact-text confirmation |
-| `withdraw_manifest` | write | Withdraw an intent you published |
-| `join_workspace` | write | Join the workspace a thread belongs to |
-| `progress_candidate` | write | Record a stage change on a counterparty you are working |
-| `withdraw_engagement` | write | Withdraw an engagement you opened |
 
-Every tool carries `readOnlyHint`, `destructiveHint` and a `title` annotation, so a client can tell a read from a write before it calls one.
+Every tool carries `readOnlyHint: true`, `destructiveHint: false` and a `title` annotation, so a client can tell before calling one that nothing leaves the session.
 
 ## Usage
 
